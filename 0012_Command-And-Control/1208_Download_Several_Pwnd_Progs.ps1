@@ -5,7 +5,7 @@ Write-Output "==================================================================
 Write-Output "Downloads several compiled Pwnd Programs (T1105)"
 Write-Output "==============================================================================="
 ################ [ List of commpiled programs to downlad ] ################
-$SoftToDownload = @("calc.exe,notepad.exe");
+$SoftToDownload = @("calc.exe","notepad.exe");
 ################ [ GLOBAL VARIABLES ] ################
 $TimeStamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss.fff K"
 $DownloadLogFile = "$env:PUBLIC\exf\Pwnd_Progs_Download.txt";
