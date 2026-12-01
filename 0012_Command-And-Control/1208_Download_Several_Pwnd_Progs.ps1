@@ -21,5 +21,7 @@ foreach ($Tool in $SoftToDownload)
     $DestinationFilename = "$DestinationPath/$Tool";
     $web = (New-Object System.Net.WebClient);
     $result = $web.DownloadFile("$DownloadRun", "$DestinationFileName");
-    Write-Output "The file $Tool has been successfully downloaded from $DownloadRun and stored to $DestinationFilename" | Out-File -FilePath "$DownloadLogFile" -Append;
+    if ([System.IO.File]::Exists("$DownloadRun")) {
+    Write-Host "The file $Tool has been successfully downloaded from $DownloadRun and stored to $DestinationFilename" | Out-File -FilePath "$DownloadLogFile" -Append;
+    }
   }
